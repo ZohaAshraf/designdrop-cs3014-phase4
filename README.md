@@ -8,8 +8,7 @@ Built for **CS3014 Applied Human Computer Science, Fall 2026, Phase 04** (high-f
 |---|---|
 | **Live demo** | https://designdrop-cs3014-phase4.vercel.app |
 | **Figma design** | https://www.figma.com/design/6z3M5gbgZhkrN5yiOrW1FI/DesignDrop-%E2%80%93-Phase-4-Hi-Fi |
-| **Figma prototype** | [[paste view-only link]] |
-| **Demo video** | [[paste link]] |
+| **Figma prototype** | https://www.figma.com/design/6z3M5gbgZhkrN5yiOrW1FI/DesignDrop-%E2%80%93-Phase-4-Hi-Fi?node-id=18-23&p=f&t=EDd1NmiUjJmwQ5Ja-0 |
 
 ## Features
 
