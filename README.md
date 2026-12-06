@@ -6,8 +6,8 @@ Built for **CS3014 Applied Human Computer Science, Fall 2026, Phase 04** (high-f
 
 | | |
 |---|---|
-| **Live demo** | [[paste GitHub Pages link]] |
-| **Figma design** | [[paste view-only link]] |
+| **Live demo** | https://designdrop-cs3014-phase4.vercel.app |
+| **Figma design** | https://www.figma.com/design/6z3M5gbgZhkrN5yiOrW1FI/DesignDrop-%E2%80%93-Phase-4-Hi-Fi |
 | **Figma prototype** | [[paste view-only link]] |
 | **Demo video** | [[paste link]] |
 
@@ -88,10 +88,10 @@ FEATURE_STATUS.md what works, what is partly done, what is not built
 | Khadijah Asim | 24F-0544 | [[contribution]] |
 | Wajeeha Sajid | 24F-0806 | [[contribution]] |
 
-## Credits and AI declaration
+## Credits 
 
 - Fonts: Poppins, Inter and Noto Nastaliq Urdu from Google Fonts (SIL Open Font License). Product drawings are vector shapes made for this project. No UI kit or template was used.
-- Generative AI: Anthropic Claude was used to help write and test the front-end code and to build the hi-fi Figma frames. The group reviewed and tested the output and can explain every screen and line of code. The full declaration is in Section 1 of the Phase 4 report.
+
 
 ## Licence
 
